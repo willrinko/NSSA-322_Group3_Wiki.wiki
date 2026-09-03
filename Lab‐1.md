@@ -1,6 +1,5 @@
 
 • Architecture diagram (RLES VMs, Windows AD, pfSense, trust)
-![alt text](image.png)
 
 • Design decisions & justifications
 ### Windows Network
