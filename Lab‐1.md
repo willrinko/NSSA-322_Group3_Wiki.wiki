@@ -34,6 +34,10 @@
 
 DNS forward lookup zone for group3.com showing WIN-DC01 at 192.168.1.10 and the Windows 11 client at 192.168.1.11.
 
+<img width="1286" height="505" alt="image" src="https://github.com/user-attachments/assets/2e51d17e-4246-4794-b118-dfa22731535c" />
+
+Linux forward lookup zone for group3l.com showing both rocky clients as well as the RHEL machine.
+
 ###DNS Dynamic Update
 
 <img width="396" height="491" alt="Screenshot 2026-09-03 at 2 18 51 PM" src="https://github.com/user-attachments/assets/8b653b35-65d8-4ae9-ad20-9e4ff2dd441b" />
