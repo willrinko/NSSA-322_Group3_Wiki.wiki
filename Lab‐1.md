@@ -60,6 +60,9 @@ Windows 11 successfully reached pfSense and WIN-DC01, and DNS resolved win-dc01.
 
 Windows DHCP scope options configured with pfSense (192.168.1.254) as the default gateway, WIN-DC01 (192.168.1.10) as DNS, and group3.com as the DNS suffix.
 
+<img width="1276" height="365" alt="image" src="https://github.com/user-attachments/assets/9c2e1026-20e0-427e-bbce-0c67392f755c" />
+
+
 ### pfSense DHCP Relay
 
 <img width="742" height="608" alt="Screenshot 2026-09-03 at 2 11 00 PM" src="https://github.com/user-attachments/assets/994814c5-cebe-4f0e-8d8c-e2d7094de8e9" />
