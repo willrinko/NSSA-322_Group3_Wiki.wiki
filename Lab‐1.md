@@ -79,6 +79,7 @@ Windows 11 client successfully received its IP address, gateway, DNS server, and
 ### Linux Clients Verification
 
 <img width="762" height="348" alt="image" src="https://github.com/user-attachments/assets/68775264-957c-460e-bf8a-2e767703b537" />
+
 Linux Clients testing ping connectivity and DNS functionality, as well as DHCP issued addresses.
 
 
@@ -106,11 +107,14 @@ I worked mainly on the Linux (group3l.com) side. I set up the two rocky clients.
 ### Sources
 
 SSSD Quick Start Guide:
+
 https://sssd.io/docs/quick-start.html
 
 Installing Active Directory Domain Services:
+
 https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/install-active-directory-domain-services--level-100-
 
 Installing an IDM Server:
+
 https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/7/html/linux_domain_identity_authentication_and_policy_guide/install-server
 
