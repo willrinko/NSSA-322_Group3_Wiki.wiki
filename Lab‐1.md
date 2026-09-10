@@ -86,7 +86,9 @@ I also verified the DHCP scope options, including the default gateway (192.168.1
 On the Windows 11 client, I verified connectivity, DNS resolution, and network settings using ping, nslookup, and ipconfig /all.
 
 
+## Individual Contribution – Will
 
+I worked mainly on the Linux (group3l.com) side. I set up the two rocky clients. I built off Khadija’s DC configurations by adding DHCP pools and DNS functionality for the Linux clients. I tested connectivity on all Linux machines and across pfsense onto the other domain (group3.com). 
 
 
 
