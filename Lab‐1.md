@@ -83,6 +83,22 @@ Windows 11 client successfully received its IP address, gateway, DNS server, and
 Linux Clients testing ping connectivity and DNS functionality, as well as DHCP issued addresses.
 
 
+# idm01.group3l.com
+idm01.group3l.com is a RHEL 9 server and the primary identity management device in the group3l.com domain.
+* Static IP Address: 192.168.2.1
+* MAC Address: 00:50:56:b0:ad:a9
+* Local Administrator Account
+** Username: student
+** Password: student
+
+## FreeIPA
+The identity management server WebUI can be accessed from http://idm01.group3l.com                                          
+
+
+
+
+
+
 ## Individual Contribution – Khadija / Amna
 
 I worked on the Windows side of Activity 0. My responsibilities included configuring and verifying DNS and DHCP on WIN-DC01, checking the forward and reverse lookup zones, and confirming that secure dynamic DNS updates were enabled.
