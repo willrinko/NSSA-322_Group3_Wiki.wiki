@@ -1,7 +1,3 @@
-
-• Architecture diagram (RLES VMs, Windows AD, pfSense, trust)
-
-• Design decisions & justifications
 ### Windows Network
 - Windows network: `192.168.1.0/24`
 - pfSense gateway: `192.168.1.254`
@@ -79,10 +75,3 @@ pfSense DHCP Relay configured on the Windows (LAN) and Linux (OPT1) interfaces, 
 <img width="679" height="625" alt="Screenshot 2026-09-03 at 2 12 06 PM" src="https://github.com/user-attachments/assets/ff0fc04f-3ae0-45f7-bf27-1b1374c31ac4" />
 
 Windows 11 client successfully received its IP address, gateway, DNS server, and domain suffix from the Windows DHCP server.
-
-
-• Troubleshooting journal (minimum 2–3 detailed entries)
-
-• Links to primary official documentation
-
-• Individual contribution note
