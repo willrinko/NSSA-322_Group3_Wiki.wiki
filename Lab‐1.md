@@ -75,3 +75,12 @@ pfSense DHCP Relay configured on the Windows (LAN) and Linux (OPT1) interfaces, 
 <img width="679" height="625" alt="Screenshot 2026-09-03 at 2 12 06 PM" src="https://github.com/user-attachments/assets/ff0fc04f-3ae0-45f7-bf27-1b1374c31ac4" />
 
 Windows 11 client successfully received its IP address, gateway, DNS server, and domain suffix from the Windows DHCP server.
+
+
+## Individual Contribution – Khadija
+
+I worked on the Windows side of Activity 0. My responsibilities included configuring and verifying DNS and DHCP on WIN-DC01, checking the forward and reverse lookup zones, and confirming that secure dynamic DNS updates were enabled.
+
+I also verified the DHCP scope options, including the default gateway (192.168.1.254), DNS server (192.168.1.10), and domain name (group3.com). I helped verify the pfSense DHCP relay configuration and confirmed that DHCP requests were being forwarded to the Windows DHCP server.
+
+On the Windows 11 client, I verified connectivity, DNS resolution, and network settings using ping, nslookup, and ipconfig /all.
