@@ -101,9 +101,16 @@ The identity management server WebUI can be accessed from http://idm01.group3l.c
 
 
 
-<img width="508" height="563" alt="image" src="https://github.com/user-attachments/assets/9e579aa4-fd67-41fe-aba1-e306a6f35954" />
+
+
+
 
 ### Proof of Two-Way Trust
+
+
+<img width="508" height="563" alt="image" src="https://github.com/user-attachments/assets/9e579aa4-fd67-41fe-aba1-e306a6f35954" />
+
+
                                           
 
 
