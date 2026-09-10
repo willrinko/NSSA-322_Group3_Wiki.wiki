@@ -98,7 +98,12 @@ idm01.group3l.com is a RHEL 9 server and the primary identity management device 
 
 ## FreeIPA
 The identity management server WebUI can be accessed from http://idm01.group3l.com
+
+
+
 <img width="508" height="563" alt="image" src="https://github.com/user-attachments/assets/9e579aa4-fd67-41fe-aba1-e306a6f35954" />
+
+### Proof of Two-Way Trust
                                           
 
 
