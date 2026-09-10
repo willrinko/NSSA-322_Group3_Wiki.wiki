@@ -1,3 +1,8 @@
+# Architecture Diagram
+<img width="996" height="757" alt="image" src="https://github.com/user-attachments/assets/d6ad44c9-dd22-4683-a502-08d538f8931b" />
+
+
+
 ### Windows Network
 - Windows network: `192.168.1.0/24`
 - pfSense gateway: `192.168.1.254`
