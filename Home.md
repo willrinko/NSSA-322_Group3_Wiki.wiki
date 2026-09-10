@@ -1,2 +1,2 @@
 Home Page for Group 3 Wiki
-<img width="781" height="546" alt="image" src="https://github.com/user-attachments/assets/063a3d46-35cb-4930-939d-c1aa0af826f3" />
+<img width="802" height="610" alt="image" src="https://github.com/user-attachments/assets/7c8b3255-add8-4f85-a00c-f923bacfc269" />
