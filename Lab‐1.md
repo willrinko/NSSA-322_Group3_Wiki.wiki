@@ -76,6 +76,11 @@ pfSense DHCP Relay configured on the Windows (LAN) and Linux (OPT1) interfaces, 
 
 Windows 11 client successfully received its IP address, gateway, DNS server, and domain suffix from the Windows DHCP server.
 
+### Linux Clients Verification
+
+<img width="762" height="348" alt="image" src="https://github.com/user-attachments/assets/68775264-957c-460e-bf8a-2e767703b537" />
+Linux Clients testing ping connectivity and DNS functionality, as well as DHCP issued addresses.
+
 
 ## Individual Contribution – Khadija / Amna
 
