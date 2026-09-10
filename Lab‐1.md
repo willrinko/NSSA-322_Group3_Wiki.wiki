@@ -84,3 +84,26 @@ I worked on the Windows side of Activity 0. My responsibilities included configu
 I also verified the DHCP scope options, including the default gateway (192.168.1.254), DNS server (192.168.1.10), and domain name (group3.com). I helped verify the pfSense DHCP relay configuration and confirmed that DHCP requests were being forwarded to the Windows DHCP server.
 
 On the Windows 11 client, I verified connectivity, DNS resolution, and network settings using ping, nslookup, and ipconfig /all.
+
+
+
+
+
+
+
+
+
+
+
+
+### Sources
+
+SSSD Quick Start Guide:
+https://sssd.io/docs/quick-start.html
+
+Installing Active Directory Domain Services:
+https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/install-active-directory-domain-services--level-100-
+
+Installing an IDM Server:
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/7/html/linux_domain_identity_authentication_and_policy_guide/install-server
+
