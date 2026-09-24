@@ -10,14 +10,14 @@
 
 <img width="750" height="345" alt="image" src="https://github.com/user-attachments/assets/2dfc02cf-19ed-44f4-8da7-1486b7711868" />
 
-## Zabbix: Single-Agent Test Commands
+## Zabbix Single-Agent Test Commands
 <img width="653" height="130" alt="image" src="https://github.com/user-attachments/assets/6742b791-93aa-400e-be71-47d40969ce35" />
 
 
-## Zabbix: Local Server Monitoring Dashboard
+## Zabbix Local Server Monitoring Dashboard
 <img width="750" height="345" alt="image" src="https://github.com/user-attachments/assets/d444560c-a39b-4af4-a6e2-0739e889ac14" />
 
-# Zabbix: Host Monitoring Configurations
+# Zabbix Host Monitoring Configurations
 <img width="1200" height="200" alt="image" src="https://github.com/user-attachments/assets/7a4fe329-2c83-4f38-afb7-f26b9a8fcb40" />
 
 
