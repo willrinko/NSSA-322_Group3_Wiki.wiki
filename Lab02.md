@@ -20,7 +20,7 @@
 We chose to display CPU load, memory usage, and disk space. These will be particularly useful as early warning signs for potential issues. Seeing available space creep down is a sign to clean up unused data or look into expanding storage. Seeing memory usage and CPU load increase is a sign to evaluate what processes are running and consider upgrading.
 
 # Host Monitoring Configurations
-<img width="1200" height="200" alt="image" src="https://github.com/user-attachments/assets/7a4fe329-2c83-4f38-afb7-f26b9a8fcb40" />
+<img width="1205" height="205" alt="image" src="https://github.com/user-attachments/assets/fe14b6fb-0563-487a-80fb-f9aaa0532b05" />
 
 
 
