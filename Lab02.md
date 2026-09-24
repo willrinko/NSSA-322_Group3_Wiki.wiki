@@ -4,7 +4,7 @@
 * 192.168.2.2
 * Rocky Linux 9.5
 * **Zabbix Web Interface Login** 
-  * zabbix.group3l.com/zabbix
+  * zabbix.group3l.com
   * Username: Admin
   * Password: zabbix
 
