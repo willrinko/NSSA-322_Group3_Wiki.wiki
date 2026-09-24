@@ -17,6 +17,8 @@
 ## Zabbix Local Server Monitoring Dashboard
 <img width="750" height="345" alt="image" src="https://github.com/user-attachments/assets/d444560c-a39b-4af4-a6e2-0739e889ac14" />
 
+We chose to display CPU load, memory usage, and disk space. These will be particularly useful as early warning signs for potential issues. Seeing available space creep down is a sign to clean up unused data or look into expanding storage. Seeing memory usage and CPU load increase is a sign to evaluate what processes are running and consider upgrading.
+
 # Host Monitoring Configurations
 <img width="1200" height="200" alt="image" src="https://github.com/user-attachments/assets/7a4fe329-2c83-4f38-afb7-f26b9a8fcb40" />
 
