@@ -13,7 +13,7 @@
 
 
 ## Zabbix: Local Server Monitoring Dashboard
-<img width="1842" height="772" alt="image" src="https://github.com/user-attachments/assets/0c6c2619-4be2-445b-a1ec-73c898a94973" />
+<img width="750" height="345" alt="image" src="https://github.com/user-attachments/assets/d444560c-a39b-4af4-a6e2-0739e889ac14" />
 
 
 
