@@ -13,6 +13,7 @@
 ## Zabbix Single-Agent Test Commands
 <img width="653" height="130" alt="image" src="https://github.com/user-attachments/assets/6742b791-93aa-400e-be71-47d40969ce35" />
 
+<img width="638" height="559" alt="Screenshot 2026-10-06 at 5 23 31 PM" src="https://github.com/user-attachments/assets/ccfc1e4a-3130-460e-bf12-9c18cf6646f3" />
 
 ## Zabbix Local Server Monitoring Dashboard
 <img width="1646" height="525" alt="image" src="https://github.com/user-attachments/assets/8a4cc2a4-b671-4add-90d1-ae4152a475ba" />
