@@ -29,3 +29,16 @@ We chose to display CPU load, memory usage, and disk space. These will be partic
 * greylog.groupl.com
 * 192.168.2.3
 * Rocky Linux 9.5
+
+
+<img width="616" height="595" alt="Screenshot 2026-10-06 at 5 22 01 PM" src="https://github.com/user-attachments/assets/42cd68e1-8b2d-4b38-96ab-89f99656049a" />
+<img width="620" height="605" alt="Screenshot 2026-10-06 at 5 22 15 PM" src="https://github.com/user-attachments/assets/ccb63fc1-a55f-4a37-b3c5-f29582893fd2" />
+<img width="614" height="539" alt="Screenshot 2026-10-06 at 5 22 32 PM" src="https://github.com/user-attachments/assets/73b8ed14-5943-465d-805b-4afb5497cf53" />
+
+<img width="615" height="609" alt="Screenshot 2026-10-06 at 5 22 24 PM" src="https://github.com/user-attachments/assets/75232edb-b03a-499e-825d-4bca2bcb5440" />
+
+<img width="608" height="494" alt="Screenshot 2026-10-06 at 5 22 49 PM" src="https://github.com/user-a
+<img width="647" height="593" alt="Screenshot 2026-10-06 at 5 23 06 PM" src="https://github.com/user-attachments/assets/7c2e10ad-223c-45db-8369-63fb303d42b7" />
+
+<img width="619" height="570" alt="Screenshot 2026-10-06 at 5 22 57 PM" src="https://github.com/user-attachments/assets/f1098210-7191-4970-ac32-a15e39871bd7" />
+ttachments/assets/153dac03-d008-4a77-b619-377e1057b19d" />
