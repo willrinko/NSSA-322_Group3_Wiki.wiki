@@ -43,3 +43,6 @@ We chose to display CPU load, memory usage, and disk space. These will be partic
 
 <img width="619" height="570" alt="Screenshot 2026-10-06 at 5 22 57 PM" src="https://github.com/user-attachments/assets/f1098210-7191-4970-ac32-a15e39871bd7" />
 ttachments/assets/153dac03-d008-4a77-b619-377e1057b19d" />
+
+<img width="2256" height="1340" alt="image" src="https://github.com/user-attachments/assets/06964db8-efeb-4bb3-8674-0e5e9df2ed99" />
+
