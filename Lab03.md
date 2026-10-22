@@ -17,7 +17,7 @@ tank/linux | Multiprotocol | LZ4 | OFF
 
 tank/backup | Generic | LZ4 | OFF
 
-<img width="1427" height="632" alt="image" src="https://github.com/user-attachments/assets/227a3379-9d54-4600-b446-04217ea1ebe7" />
+<img width="1427" height="532" alt="image" src="https://github.com/user-attachments/assets/227a3379-9d54-4600-b446-04217ea1ebe7" />
 
 
 
