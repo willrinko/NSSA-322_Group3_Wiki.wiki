@@ -6,7 +6,7 @@
 
 TrueNAS Web Interface Creds (truenas_admin:admin)
 
-<img width="1437" height="837" alt="image" src="https://github.com/user-attachments/assets/514e17d4-f158-4cda-bd1f-65de4f03912e" />
+<img width="1420" height="600" alt="image" src="https://github.com/user-attachments/assets/a9cf8ae5-c6f3-49f8-8e9d-d73b9f9fdba4" />
 
 
 
