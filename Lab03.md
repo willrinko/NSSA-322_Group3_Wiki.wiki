@@ -10,8 +10,11 @@ TrueNAS Web Interface Creds (truenas_admin:admin)
 
 
 Dataset | Preset | Compression | Atime
+
 tank/dept | Multiprotocol | LZ4 | OFF
+
 tank/linux | Multiprotocol | LZ4 | OFF
+
 tank/backup | Generic | LZ4 | OFF
 
 
