@@ -8,6 +8,19 @@ TrueNAS Web Interface Creds (truenas_admin:admin)
 
 <img width="1420" height="600" alt="image" src="https://github.com/user-attachments/assets/a9cf8ae5-c6f3-49f8-8e9d-d73b9f9fdba4" />
 
+<html>
+<body>
+<!--StartFragment-->
+Dataset | Preset / share type | Compression | Atime
+-- | -- | -- | --
+tank/dept | Multiprotocol | LZ4 | OFF
+tank/linux | Multiprotocol | LZ4 | OFF
+tank/backup | Generic | LZ4 | OFF
+
+<!--EndFragment-->
+</body>
+</html>
+
 
 
 ## Scheduler Server  
