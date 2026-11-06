@@ -60,5 +60,12 @@ tank/backup | Generic | LZ4 | OFF
 ## Figure 9
 <img width="798" height="453" alt="Screenshot 2026-11-05 at 4 40 50 PM" src="https://github.com/user-attachments/assets/b8e95d88-4afc-441d-892d-11deb3566fdf" />
 
+## Figure 10
+### Event Definition
+<img width="1467" height="561" alt="Screenshot 2026-11-05 at 7 36 01 PM" src="https://github.com/user-attachments/assets/f61869bc-e65a-4533-9023-63aa9794e24a" />
 
+### Last Successful Run
+<img width="1470" height="692" alt="Screenshot 2026-11-05 at 7 36 59 PM" src="https://github.com/user-attachments/assets/6f8728bd-a38b-4fd2-a824-66b5a97f0437" />
 
+### Job Script 
+<img width="1312" height="660" alt="Screenshot 2026-11-05 at 7 38 08 PM" src="https://github.com/user-attachments/assets/73825033-bded-4419-981b-0c4669019525" />
