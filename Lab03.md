@@ -28,7 +28,7 @@ tank/backup | Generic | LZ4 | OFF
 
 # Activity 2
 ## Directory Services Status
-<img width="2547" height="817" alt="image" src="https://github.com/user-attachments/assets/fcb6d636-9c00-43bd-b85e-bfaec242eb94" />
+<img width="2547" height="517" alt="image" src="https://github.com/user-attachments/assets/fcb6d636-9c00-43bd-b85e-bfaec242eb94" />
 
 ## Writer and Reader
 ### Map with Writer Account
