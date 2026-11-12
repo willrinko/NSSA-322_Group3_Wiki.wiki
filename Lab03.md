@@ -38,7 +38,7 @@ tank/backup | Generic | LZ4 | OFF
 <img width="2605" height="571" alt="image" src="https://github.com/user-attachments/assets/37a2b24e-a4d7-4bfb-8ff4-4efba4ad53c0" />
 
 ## NFS Mount
-<img width="2503" height="774" alt="image" src="https://github.com/user-attachments/assets/d94f125c-5a86-48dc-bab5-6b4314735260" />
+<img width="2503" height="374" alt="image" src="https://github.com/user-attachments/assets/d94f125c-5a86-48dc-bab5-6b4314735260" />
 
 # Activity 3 
 ## Figure 6
