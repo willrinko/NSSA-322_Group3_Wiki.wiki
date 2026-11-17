@@ -11,7 +11,9 @@
 
 ### ACTIVITY 2 ###
 
+<img width="708" height="270" alt="image" src="https://github.com/user-attachments/assets/d21131da-296a-4a84-8c4f-0679e3dcafd0" />
 
+<img width="777" height="682" alt="image" src="https://github.com/user-attachments/assets/5280fab6-47e7-4fe5-9037-a105bcbe0864" />
 
 
 ### ACTIVITY 3 ###
