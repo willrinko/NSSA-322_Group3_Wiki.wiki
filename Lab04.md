@@ -33,6 +33,10 @@
 
 # Figure 7 (Remote Browser HTTPS. Windows (or other remote) browser on both sites. Include the address bar.)
 
+<img width="935" height="370" alt="image" src="https://github.com/user-attachments/assets/6f64259b-6c44-48f3-88f2-ab5707e5d22d" />
+
+# Figure 8 (ACME Result. Successful certbot output, or the failure message.)
+
 
 
 ### ACTIVITY 4 ###
