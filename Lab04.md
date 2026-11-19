@@ -17,7 +17,8 @@
 
 
 ### ACTIVITY 3 ###
-
+# Figure 5 (Certificate SAN. openssl x509 or s_client output showing subject and SAN.)
+<img width="927" height="238" alt="image" src="https://github.com/user-attachments/assets/c87b2a38-1970-46ba-bdf6-2581caa054a4" />
 
 
 
