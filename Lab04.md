@@ -17,17 +17,18 @@
 
 
 ### ACTIVITY 3 ###
-# Figure 5 (Certificate SAN. openssl x509 or s_client output showing subject and SAN.)
+
 <img width="927" height="238" alt="image" src="https://github.com/user-attachments/assets/c87b2a38-1970-46ba-bdf6-2581caa054a4" />
-# Figure 6 (HTTPS and Redirect. curl -kI of http and https for at least one name.)
+# Figure 5 (Certificate SAN. openssl x509 or s_client output showing subject and SAN.)
+
 <img width="787" height="645" alt="image" src="https://github.com/user-attachments/assets/f4e88cf8-9fba-4e5e-87d0-5bd6fd684f12" />
-# Figure 7 (Remote Browser HTTPS. Windows (or other remote) browser on both sites. Include the
-address bar.)
+# Figure 6 (HTTPS and Redirect. curl -kI of http and https for at least one name.)
+
 
 <img width="877" height="792" alt="image" src="https://github.com/user-attachments/assets/93124192-330e-418f-91ca-bf5bb0b8af39" />
 
 <img width="432" height="152" alt="image" src="https://github.com/user-attachments/assets/9fe76f53-4448-4d20-b764-d46356f0766e" />
-
+# Figure 7 (Remote Browser HTTPS. Windows (or other remote) browser on both sites. Include the address bar.)
 
 
 
