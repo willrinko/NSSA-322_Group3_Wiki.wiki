@@ -12,9 +12,11 @@ Figure 1 — Host and MX
 
 Figure 2 — iRedMail Services
 
-
 <img width="1024" height="722" alt="Screenshot_2026-12-03_17-32-51" src="https://github.com/user-attachments/assets/dd1069f7-b7ed-4f6d-bd34-883ff9af73e9" />
-Figure 2 — iRedMail Services
+Figure 3 — iRedAdmin Login
 
 ## Activity 2
+
+<img width="3035" height="1739" alt="fig4" src="https://github.com/user-attachments/assets/0b0101e3-6b05-4527-9a92-298e8ae0c3ac" />
+Figure 4 — Roundcube Round-Trip
 
