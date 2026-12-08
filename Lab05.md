@@ -26,5 +26,13 @@ Figure 4 — Roundcube Round-Trip
 <img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/d62e2ca9-9278-4a17-b174-b3e1f8287f18" />
 
 Figure 5 — Linux Client
+
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/bd51e0ba-0976-4a1b-bdde-fa0eedf5c37e" />
+
 Figure 6 — Windows Client
+
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/92f402e5-d50e-40f9-90b7-d80b7a24b923" />
+
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/d2c35d14-f1a3-4052-940e-8ae5848b23b5" />
+
 Figure 7 — TLS on 587 and 99
