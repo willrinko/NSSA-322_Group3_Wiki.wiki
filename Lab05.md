@@ -36,3 +36,13 @@ Figure 6 — Windows Client
 <img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/d2c35d14-f1a3-4052-940e-8ae5848b23b5" />
 
 Figure 7 — TLS on 587 and 99
+
+## Activity 4
+
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/94c3f7c4-102f-420f-88c2-4c84b1b96b3e" />
+
+Figure 8 — SPF and DKIM
+
+NOTE: Figure 9 requires Zabbix/Greylog which were lost in the rles outage. Sections of labs that rely on previous labs have been waived.
+
+Figure 9 — Observability Hook
