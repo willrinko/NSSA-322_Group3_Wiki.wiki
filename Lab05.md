@@ -23,4 +23,8 @@ Figure 4 — Roundcube Round-Trip
 
 ## Activity 3
 
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/d62e2ca9-9278-4a17-b174-b3e1f8287f18" />
 
+Figure 5 — Linux Client
+Figure 6 — Windows Client
+Figure 7 — TLS on 587 and 99
