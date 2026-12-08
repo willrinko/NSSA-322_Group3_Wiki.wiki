@@ -17,6 +17,9 @@ Figure 3 — iRedAdmin Login
 
 ## Activity 2
 
-<img width="3035" height="1739" alt="fig4" src="https://github.com/user-attachments/assets/0b0101e3-6b05-4527-9a92-298e8ae0c3ac" />
+<img width="800" height="450" alt="fig4" src="https://github.com/user-attachments/assets/0b0101e3-6b05-4527-9a92-298e8ae0c3ac" />
 Figure 4 — Roundcube Round-Trip
+
+## Activity 3
+
 
