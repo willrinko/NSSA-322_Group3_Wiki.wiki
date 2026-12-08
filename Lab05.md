@@ -1,1 +1,20 @@
-*Placeholder*
+# Lab 05
+## Activity 0
+
+<img width="978" height="142" alt="Screenshot_2026-12-03_16-40-54" src="https://github.com/user-attachments/assets/85d9752f-0451-4d43-a630-1f5e222e8d3e" />
+Figure 1 — Host and MX
+
+## Activity 1
+
+<img width="1052" height="200" alt="Screenshot_2026-12-03_17-01-36" src="https://github.com/user-attachments/assets/30a346b3-1e46-4b9f-adf5-c86aaf511c28" />
+
+<img width="1118" height="526" alt="Screenshot_2026-12-03_17-20-22" src="https://github.com/user-attachments/assets/5be8fcca-f8aa-430c-ae95-f9c2a5e4ee91" />
+
+Figure 2 — iRedMail Services
+
+
+<img width="1024" height="722" alt="Screenshot_2026-12-03_17-32-51" src="https://github.com/user-attachments/assets/dd1069f7-b7ed-4f6d-bd34-883ff9af73e9" />
+Figure 2 — iRedMail Services
+
+## Activity 2
+
